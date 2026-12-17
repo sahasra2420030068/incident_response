@@ -29,14 +29,13 @@ app.add_middleware(
     allow_origins=[
         "http://localhost:5173",
         "http://127.0.0.1:5173",
-        "https://phoenix-ai-git-main-2420030068-8437s-projects.vercel.app",
+        "https://phoenix-ai-alpha.vercel.app"
     ],
-    allow_origin_regex=r"https://phoenix-[a-z0-9]+-2420030068-8437s-projects\.vercel\.app",
+    allow_origin_regex=r"https://phoenix-[a-zA-Z0-9-]+-2420030068-8437s-projects\.vercel\.app",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
 class Incident(BaseModel):
     incident_id: str
     title: str
